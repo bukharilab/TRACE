@@ -31,4 +31,4 @@ Original source databases should be acquired from their providers rather than mi
 
 The official pipeline is forthcoming. It should contain version-pinned input acquisition, filtering and template construction, source-to-context manifests, deterministic split and presentation mapping, annotation/label documentation, evaluation scripts and commands, model versions and dependency locks, and final result checksums. The illustrative helper in src is not the research implementation.
 
-No benchmark files, full source databases or Hugging Face dataset have been uploaded.
+The [TRACE dataset card on Hugging Face](https://huggingface.co/datasets/BukhariLab/TRACE) has been created for documentation. No benchmark files or full source databases have been uploaded.
